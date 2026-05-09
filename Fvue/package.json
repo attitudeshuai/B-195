@@ -1,0 +1,21 @@
+{
+  "name": "lanx-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "蓝星大学生科创项目管理系统前端",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.15",
+    "vue-router": "^4.2.5",
+    "axios": "^1.6.5",
+    "echarts": "^5.4.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "vite": "^5.0.12"
+  }
+}
