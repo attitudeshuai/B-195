@@ -69,7 +69,7 @@ const handleLogin = async () => {
     const data = await login(loginForm.value)
     
     // 保存 token 和用户信息
-    localStorage.setItem('token', data.access_token)
+    localStorage.setItem('token', data.token)
     localStorage.setItem('userInfo', JSON.stringify({
       userId: data.userId,
       username: data.username,
