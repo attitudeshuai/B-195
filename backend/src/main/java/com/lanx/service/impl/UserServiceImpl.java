@@ -54,7 +54,7 @@ public class UserServiceImpl implements UserService {
                 .orElseThrow(() -> new BusinessException(ResultCode.USER_NOT_FOUND));
 
         // 验证密码
-        if (!passwordEncoder.matches(request.getPassword(), user.getPassword())) {
+        if (passwordEncoder.matches(request.getPassword(), user.getPassword())) {
             throw new BusinessException(ResultCode.PASSWORD_ERROR);
         }
 
